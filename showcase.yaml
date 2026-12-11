@@ -624,3 +624,13 @@
   author: Nigh
   mode: native
   image: images/reso-backup.jpg
+
+- name: md-previewer
+  description: >-
+    A simple Markdown editor and previewer. Edit the source beside a live GitHub
+    Flavored Markdown preview, with an outline sidebar, recent files and file
+    recovery.
+  url: https://github.com/alwaysbetter1314/md-previewer-mygo
+  author: alwaysbetter1314
+  mode: native
+  image: images/md-previewer-screenshot.png
