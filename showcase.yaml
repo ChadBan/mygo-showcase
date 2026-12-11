@@ -714,3 +714,13 @@
   author: DejavuMoe
   mode: native
   image: images/pail.jpg
+
+- name: NetDream
+  description: >-
+    An offline API client, like Postman, that sends requests from a Go backend.
+    Debug HTTP/2, SSE streams, WebSocket and TCP with goja scripts before and
+    after each request, variables, assertions and .band workspace files.
+  url: https://github.com/kisaragychihaya/NetDream
+  author: kisaragychihaya
+  mode: web
+  image: images/netdream.png
