@@ -724,3 +724,13 @@
   author: kisaragychihaya
   mode: web
   image: images/netdream.png
+
+- name: "CarryDock · 绿驿管家"
+  description: >-
+    A portable software manager for Windows. Drop in archives or executables to
+    add apps, then search, launch and update them in place, with per-app launch
+    arguments, environment variables and Start Menu shortcuts.
+  url: https://carrydock.devyi.com/
+  author: youzhiran
+  mode: native
+  image: images/carrydock.jpg
