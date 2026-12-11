@@ -883,3 +883,14 @@
   author: gonewx
   mode: web
   image: images/quotawatcher.jpg
+
+- name: Koma
+  description: >-
+    A screenshot and annotation tool for Windows. Press Ctrl+Shift+A to freeze
+    every monitor, snap to windows, annotate in place and double-click to copy;
+    it also captures scrolling windows, pins shots on the desktop and reads text
+    with OCR.
+  url: https://github.com/Kutius/koma
+  author: Kutius
+  mode: native
+  image: images/koma.png
