@@ -655,3 +655,13 @@
   author: DBAAZzz
   mode: native
   image: images/skill-stow.jpg
+
+- name: Eternally
+  description: >-
+    A Windows 11 input method that translates as you type. Pick words and
+    preview the translation next to the caret, press Enter to insert it in the
+    current app, or switch to regular typing with a shortcut.
+  url: https://github.com/wiptgdxv/Eternally
+  author: wiptgdxv
+  mode: native
+  image: images/eternally.jpg
